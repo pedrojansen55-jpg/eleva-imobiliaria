@@ -349,18 +349,113 @@ export default function Home() {
 {/* CARD 10 */}
 <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
   <div className="h-56 overflow-hidden">
-    <img src="/mariafarinha/mariafarinha.png" alt="Marinha Farinha Flats Residence" className="h-full w-full object-cover object-[center_65%]" />
+    <img src="/mariafarinha/mariafarinha.png" alt="Maria Farinha Flats Residence" className="h-full w-full object-cover object-[center_65%]" />
   </div>
   <div className="p-6">
     <p className="text-xs font-bold uppercase tracking-wider text-[#283765]">Empreendimento</p>
-    <h3 className="mt-2 text-xl font-bold text-slate-900">Marinha Farinha Flats Residence</h3>
+    <h3 className="mt-2 text-xl font-bold text-slate-900">Maria Farinha Flats Residence</h3>
     <div className="mt-2 space-y-1 text-sm leading-6 text-slate-500">
       <p>2 ou 3 quartos com 1 suíte</p>
       <p>Maria Farinha • Paulista</p>
       <p>A partir de R$ 304.500,00</p>
     </div>
-    <a href="https://wa.me/5581994897832?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Marinha%20Farinha%20Flats%20Residence.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" className="mt-5 block rounded-lg border border-slate-300 px-4 py-3 text-center text-sm font-semibold text-slate-900 transition hover:bg-[#F5F1E8]">
-      Quero conhecer o Marinha Farinha
+    <a href="https://wa.me/5581994897832?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Maria%20Farinha%20Flats%20Residence.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" className="mt-5 block rounded-lg border border-slate-300 px-4 py-3 text-center text-sm font-semibold text-slate-900 transition hover:bg-[#F5F1E8]">
+      Quero conhecer o Maria Farinha
+    </a>
+  </div>
+</div>
+
+{/* CARD 11 */}
+<div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+  <div className="h-56 overflow-hidden">
+    <img src="/brisamar/brisamar.png" alt="Brisa do Mar" className="h-full w-full object-cover object-[center_40%]" />
+  </div>
+  <div className="p-6">
+    <p className="text-xs font-bold uppercase tracking-wider text-[#283765]">Empreendimento</p>
+    <h3 className="mt-2 text-xl font-bold text-slate-900">Brisa do Mar</h3>
+    <div className="mt-2 space-y-1 text-sm leading-6 text-slate-500">
+      <p>2 quartos ou 2 quartos com 1 suíte</p>
+      <p>Candeias • Jaboatão dos Guararapes</p>
+      <p>A partir de R$ 265.000,00</p>
+    </div>
+    <a href="https://wa.me/5581994897832?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Brisa%20do%20Mar.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" className="mt-5 block rounded-lg border border-slate-300 px-4 py-3 text-center text-sm font-semibold text-slate-900 transition hover:bg-[#F5F1E8]">
+      Quero conhecer o Brisa do Mar
+    </a>
+  </div>
+</div>
+
+{/* CARD 12 */}
+<div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+  <div className="h-56 overflow-hidden">
+    <img src="/horizon/horizon.png" alt="Horizon" className="h-full w-full object-cover object-[center_85%]" />
+  </div>
+  <div className="p-6">
+    <p className="text-xs font-bold uppercase tracking-wider text-[#283765]">Empreendimento</p>
+    <h3 className="mt-2 text-xl font-bold text-slate-900">Horizon</h3>
+    <div className="mt-2 space-y-1 text-sm leading-6 text-slate-500">
+      <p>2 quartos</p>
+      <p>Iputinga • Recife</p>
+      <p>A partir de R$ 272.000,00</p>
+    </div>
+    <a href="https://wa.me/5581994897832?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Horizon.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" className="mt-5 block rounded-lg border border-slate-300 px-4 py-3 text-center text-sm font-semibold text-slate-900 transition hover:bg-[#F5F1E8]">
+      Quero conhecer o Horizon
+    </a>
+  </div>
+</div>
+
+{/* CARD 13 */}
+<div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+  <div className="h-56 overflow-hidden">
+   <img src="/aura/aura.png" alt="Aurá Beira Mar" className="h-full w-full object-cover object-[center_85%]" />
+  </div>
+  <div className="p-6">
+    <p className="text-xs font-bold uppercase tracking-wider text-[#283765]">Empreendimento</p>
+    <h3 className="mt-2 text-xl font-bold text-slate-900">Aurá Beira Mar</h3>
+    <div className="mt-2 space-y-1 text-sm leading-6 text-slate-500">
+      <p>1 quarto ou Studio</p>
+      <p>Tamandaré • PE</p>
+      <p>A partir de R$ 289.000,00</p>
+    </div>
+    <a href="https://wa.me/5581994897832?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Aur%C3%A1%20Beira%20Mar.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" className="mt-5 block rounded-lg border border-slate-300 px-4 py-3 text-center text-sm font-semibold text-slate-900 transition hover:bg-[#F5F1E8]">
+      Quero conhecer o Aurá Beira Mar
+    </a>
+  </div>
+</div>
+
+{/* CARD 14 — CITTA SAN MARTIN */}
+<div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+  <div className="h-56 overflow-hidden">
+    <img src="/sanmartin/sanmartin.png" alt="Città San Martin" className="h-full w-full object-cover" />
+  </div>
+  <div className="p-6">
+    <p className="text-xs font-bold uppercase tracking-wider text-[#283765]">Empreendimento</p>
+    <h3 className="mt-2 text-xl font-bold text-slate-900">Città San Martin</h3>
+    <div className="mt-2 space-y-1 text-sm leading-6 text-slate-500">
+      <p>2 quartos</p>
+      <p>San Martin • Recife</p>
+      <p>A partir de R$ 255.000,00</p>
+    </div>
+    <a href="https://wa.me/5581994897832?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Citt%C3%A0%20San%20Martin.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" className="mt-5 block rounded-lg border border-slate-300 px-4 py-3 text-center text-sm font-semibold text-slate-900 transition hover:bg-[#F5F1E8]">
+      Quero conhecer o Città San Martin
+    </a>
+  </div>
+</div>
+
+{/* CARD 15 — CITTA JOSE RUFINO */}
+<div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+  <div className="h-56 overflow-hidden">
+    <img src="/joserufino/joserufino.png" alt="Città José Rufino" className="h-full w-full object-cover" />
+  </div>
+  <div className="p-6">
+    <p className="text-xs font-bold uppercase tracking-wider text-[#283765]">Empreendimento</p>
+    <h3 className="mt-2 text-xl font-bold text-slate-900">Città José Rufino</h3>
+    <div className="mt-2 space-y-1 text-sm leading-6 text-slate-500">
+      <p>2 quartos ou 2 quartos com 1 suíte</p>
+      <p>Av. Dr. José Rufino • Recife</p>
+      <p>A partir de R$ 270.000,00</p>
+    </div>
+    <a href="https://wa.me/5581994897832?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Citt%C3%A0%20Jos%C3%A9%20Rufino.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" className="mt-5 block rounded-lg border border-slate-300 px-4 py-3 text-center text-sm font-semibold text-slate-900 transition hover:bg-[#F5F1E8]">
+      Quero conhecer o Città José Rufino
     </a>
   </div>
 </div>
