@@ -444,7 +444,7 @@ export default function Home() {
 {/* CARD 15 — CITTA JOSE RUFINO */}
 <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
   <div className="h-56 overflow-hidden">
-    <img src="/joserufino/joserufino.png" alt="Città José Rufino" className="h-full w-full object-cover" />
+    <img src="/joserufino/joserufino.png" alt="Città José Rufino" className="h-full w-full object-cover object-[center_85%]" />
   </div>
   <div className="p-6">
     <p className="text-xs font-bold uppercase tracking-wider text-[#283765]">Empreendimento</p>
@@ -459,6 +459,48 @@ export default function Home() {
     </a>
   </div>
 </div>
+
+{/* CARD 16 — LIVING CAPIBARIBE */}
+<div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+  <div className="h-56 overflow-hidden">
+    <img src="/livingcapiba/livingcapiba.png" alt="Living Capibaribe" className="h-full w-full object-cover object-[center_85%]" />
+  </div>
+  <div className="p-6">
+    <p className="text-xs font-bold uppercase tracking-wider text-[#283765]">Empreendimento</p>
+    <h3 className="mt-2 text-xl font-bold text-slate-900">Living Capibaribe</h3>
+    <div className="mt-2 space-y-1 text-sm leading-6 text-slate-500">
+      <p>1 quarto com suíte ou Loft</p>
+      <p>Torre • Recife</p>
+      <p>A partir de R$ 328.000,00</p>
+    </div>
+    <a href="https://wa.me/5581994897832?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Living%20Capibaribe.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" className="mt-5 block rounded-lg border border-slate-300 px-4 py-3 text-center text-sm font-semibold text-slate-900 transition hover:bg-[#F5F1E8]">
+      Quero conhecer o Living Capibaribe
+    </a>
+  </div>
+</div>
+
+
+{/* CARD 17 — CIDADE JARDIM EMPRESARIAL */}
+<div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+  <div className="h-56 overflow-hidden">
+    <img src="/cidadejardim/cidadejardim.png" alt="Cidade Jardim Empresarial" className="h-full w-full object-cover" />
+  </div>
+  <div className="p-6">
+    <p className="text-xs font-bold uppercase tracking-wider text-[#283765]">Sala Empresarial</p>
+    <h3 className="mt-2 text-xl font-bold text-slate-900">Cidade Jardim Empresarial</h3>
+    <div className="mt-2 space-y-1 text-sm leading-6 text-slate-500">
+      <p>37 m² • Sala empresarial</p>
+      <p>Aflitos • Recife</p>
+      <p>Salas moduláveis com possibilidade de integração</p>
+      <p>Auditório, salas de reunião, terraço verde e minimarket</p>
+      <p>Consulte valores e condições</p>
+    </div>
+    <a href="https://wa.me/5581994897832?text=Ol%C3%A1!%20Tenho%20interesse%20na%20sala%20empresarial%20do%20Cidade%20Jardim.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" className="mt-5 block rounded-lg border border-slate-300 px-4 py-3 text-center text-sm font-semibold text-slate-900 transition hover:bg-[#F5F1E8]">
+      Quero conhecer esta sala
+    </a>
+  </div>
+</div>
+
 </div>
 
         </div>
