@@ -262,7 +262,7 @@ export default function Home() {
     <div className="mt-2 space-y-1 text-sm leading-6 text-slate-500">
       <p>2 quartos com 1 suíte</p>
       <p>Imbiribeira • Recife</p>
-      <p>A partir de R$ 314.900,00</p>
+      <p>A partir de R$ 324.900,00</p>
     </div>
     <a href="https://wa.me/5581994897832?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Morata%20Living.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" className="mt-5 block rounded-lg border border-slate-300 px-4 py-3 text-center text-sm font-semibold text-slate-900 transition hover:bg-[#F5F1E8]">
       Quero conhecer o Morata Living
@@ -281,7 +281,7 @@ export default function Home() {
     <div className="mt-2 space-y-1 text-sm leading-6 text-slate-500">
       <p>2 quartos</p>
       <p>Várzea • Recife</p>
-      <p>A partir de R$ 231.600,00</p>
+      <p>A partir de R$ 252.600,00</p>
     </div>
     <a href="https://wa.me/5581994897832?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Nature%20V%C3%A1rzea.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" className="mt-5 block rounded-lg border border-slate-300 px-4 py-3 text-center text-sm font-semibold text-slate-900 transition hover:bg-[#F5F1E8]">
       Quero conhecer o Nature Várzea
